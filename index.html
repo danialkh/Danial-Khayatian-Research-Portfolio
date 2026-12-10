@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research Portfolio — Danial Khayatian | TU Delft HBC PhD</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1a202c;
+      --muted: #4a5568;
+      --accent: #0076c2; /* TU Delft Cyan */
+      --border: #cbd5e0;
+      --header-bg: #f7fafc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--bg);
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+    header {
+      border-bottom: 3px solid var(--accent);
+      padding-bottom: 1.25rem;
+      margin-bottom: 2rem;
+    }
+    h1 {
+      font-size: 1.85rem;
+      margin: 0 0 0.35rem;
+      color: #0b1f3a;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.98rem;
+      margin: 0;
+    }
+    h2 {
+      font-size: 1.35rem;
+      color: #0b1f3a;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.35rem;
+      margin-top: 2.25rem;
+      margin-bottom: 1rem;
+    }
+    .profile-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.85rem 1.5rem;
+      background: var(--header-bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1.15rem 1.35rem;
+    }
+    .profile-item strong {
+      display: block;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    p {
+      margin: 0 0 1rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.75rem;
+      font-size: 0.93rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 0.7rem 0.8rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: var(--header-bg);
+      font-weight: 600;
+      color: #0b1f3a;
+    }
+    tr:nth-child(even) td {
+      background: #fcfdfe;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      word-break: break-word;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Danial Khayatian — Research Portfolio</h1>
+    <p class="subtitle">
+      Application for PhD Position: Multi-Agent Systems for Human–Building Coordination (TU Delft, Faculty of CEG — Supervisor: Dr. Ranjith Soman)
+    </p>
+  </header>
+
+  <!-- 1. PROFILE -->
+  <section id="profile">
+    <h2>1. Profile</h2>
+    <div class="profile-grid">
+      <div class="profile-item">
+        <strong>Master’s Degree &amp; Discipline</strong>
+        MSc in Computer Science and Engineering (LM-32)
+      </div>
+      <div class="profile-item">
+        <strong>University</strong>
+        Alma Mater Studiorum – Università di Bologna (Cesena Campus, Italy)
+      </div>
+      <div class="profile-item">
+        <strong>Master’s Thesis Title</strong>
+        Semantic Layer and Agentic Context Modeling for Enterprise Data Platforms <em>(in progress; defense scheduled prior to March 2027)</em>
+      </div>
+      <div class="profile-item">
+        <strong>Earliest Possible Starting Date</strong>
+        March 15, 2027 (immediately following MSc thesis defense)
+      </div>
+      <div class="profile-item">
+        <strong>Contact &amp; Profiles</strong>
+        <a href="mailto:danial.khayatian@studio.unibo.it">danial.khayatian@studio.unibo.it</a> |
+        <a href="https://github.com/danialkh" target="_blank" rel="noopener">GitHub</a> |
+        <a href="https://www.linkedin.com/in/danial-khayatian-9a9610308/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. MOTIVATION -->
+  <section id="motivation">
+    <h2>2. Motivation</h2>
+    <p>
+      Buildings sit at the center of Europe’s energy transition, yet even sensor-rich environments routinely miss energy targets while leaving occupants dissatisfied with thermal comfort, daylight, and air quality. The Human–Building Coordination (HBC) PhD project directly addresses this gap by treating building management not as opaque single-objective automation, but as a multi-agent negotiation problem between specialized building agents and human occupants.
+    </p>
+    <p>
+      My research and engineering background spans BDI multi-agent systems (Jason/AgentSpeak), LLM-based agentic workflows with deterministic schema validation, explainable machine learning (SHAP), and real-time physical simulation (CARLA/MQTT). Applying these methods to cognitive digital twins—where agents reason under incomplete sensing data, reconcile competing occupant priorities, and justify their recommendations transparently—is the exact intersection where I want to build my doctoral research. Collaborating across TU Delft, ETH Zurich, EPFL, and Empa offers an ideal environment to validate formal multi-agent reasoning in real-world living labs.
+    </p>
+  </section>
+
+  <!-- 3. TECHNICAL SKILLS -->
+  <section id="technical-skills">
+    <h2>3. Technical Skills</h2>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 28%;">Language, framework, or tool</th>
+          <th style="width: 40%;">Past project</th>
+          <th style="width: 32%;">Evidence</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Java 21, Jason 3.3.0 (AgentSpeak), MQTT</td>
+          <td>Distributed BDI multi-agent system for decentralized vehicle fleet predictive maintenance and coordination.</td>
+          <td><a href="https://github.com/Dias266/ISE2/tree/main/Multi-Agent-System-for-Autonomous-Vehicle-Predictive-Maintenance-main" target="_blank" rel="noopener">https://github.com/Dias266/ISE2/tree/main/Multi-Agent-System-for-Autonomous-Vehicle-Predictive-Maintenance-main</a></td>
+        </tr>
+        <tr>
+          <td>Python, Google ADK, LangGraph, FastMCP, Pydantic</td>
+          <td>Multi-agent generative AI auditing and synthesis pipeline with deterministic JSON schema validation.</td>
+          <td>Proprietary production system (Huddlefix OÜ); architecture details in CV</td>
+        </tr>
+        <tr>
+          <td>Python, scikit-learn, Weka, SHAP, Isolation Forest</td>
+          <td>Comparative anomaly detection and explainable machine learning study for predictive maintenance decisions.</td>
+          <td><a href="https://github.com/Dias266/Vehicle-Predictive-Maintenance-Analytics" target="_blank" rel="noopener">https://github.com/Dias266/Vehicle-Predictive-Maintenance-Analytics</a></td>
+        </tr>
+        <tr>
+          <td>Python, CARLA Simulator, V2X / MQTT</td>
+          <td>Physics-based urban intersection simulation with cooperative roadside perception and hazard warning agents.</td>
+          <td><a href="https://github.com/Dias266/Roadside-Assistant-for-Hidden-Pedestrians-Cyclists1" target="_blank" rel="noopener">https://github.com/Dias266/Roadside-Assistant-for-Hidden-Pedestrians-Cyclists1</a></td>
+        </tr>
+        <tr>
+          <td>Docker, CircleCI, Node.js, React, PostgreSQL</td>
+          <td>Containerized multi-agent platform with automated CI/CD testing and full-stack telemetry dashboards.</td>
+          <td><a href="https://github.com/Dias266/Multi-Agent-System-for-Autonomous-Vehicle-Predictive-Maintenance" target="_blank" rel="noopener">https://github.com/Dias266/Multi-Agent-System-for-Autonomous-Vehicle-Predictive-Maintenance</a></td>
+        </tr>
+        <tr>
+          <td>BM25 Retrieval, RAG Pipelines, LangFuse, Go</td>
+          <td>Hybrid information retrieval engine, LLM observability tracing, and cryptographic verification modules.</td>
+          <td><a href="https://www.boot.dev/certificates/8ddb5c1c-f5e0-4379-93a9-7a74ea28c8bf" target="_blank" rel="noopener">https://www.boot.dev/certificates/8ddb5c1c-f5e0-4379-93a9-7a74ea28c8bf</a></td>
+        </tr>
+        <tr>
+          <td>Apache Spark (PySpark), Scala, Kafka, Kubernetes</td>
+          <td>Event-driven distributed microservices and large-scale clinical risk analytics pipelines.</td>
+          <td><a href="https://github.com/danialkh/shipping-on-the-air-assignment1" target="_blank" rel="noopener">https://github.com/danialkh/shipping-on-the-air-assignment1</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 4. EXPERIENCE AND FIT -->
+  <section id="experience-and-fit">
+    <h2>4. Experience and Fit</h2>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 28%;">Requirement or research activity</th>
+          <th style="width: 44%;">Experience and contribution</th>
+          <th style="width: 28%;">Evidence</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Multi-agent systems and decentralized agent coordination</td>
+          <td>Needed to coordinate competing building subsystems. Designed BDI agents in Jason/Java communicating over MQTT to negotiate maintenance actions across distributed nodes.</td>
+          <td><a href="https://github.com/Dias266/ISE2/tree/main/Multi-Agent-System-for-Autonomous-Vehicle-Predictive-Maintenance-main" target="_blank" rel="noopener">https://github.com/Dias266/ISE2/tree/main/Multi-Agent-System-for-Autonomous-Vehicle-Predictive-Maintenance-main</a></td>
+        </tr>
+        <tr>
+          <td>Transformer-based agentic AI and structured reasoning</td>
+          <td>Needed for traceable occupant-agent dialogue. Architected multi-agent LLM workflows with Pydantic validation and LangFuse tracing for auditable, structured proposals.</td>
+          <td>Production system at Huddlefix OÜ (see CV)</td>
+        </tr>
+        <tr>
+          <td>Explainable AI (XAI) and predictive modeling</td>
+          <td>Needed so occupants trust system recommendations. Built anomaly detection and Random Forest models using SHAP values to explain sensor-driven predictions.</td>
+          <td><a href="https://github.com/Dias266/Vehicle-Predictive-Maintenance-Analytics" target="_blank" rel="noopener">https://github.com/Dias266/Vehicle-Predictive-Maintenance-Analytics</a></td>
+        </tr>
+        <tr>
+          <td>Physics-based simulation and sensor-software integration</td>
+          <td>Needed for digital twin prototyping. Developed a CARLA simulation integrating roadside sensors and MQTT messaging to infer occluded agent behavior.</td>
+          <td><a href="https://github.com/Dias266/Roadside-Assistant-for-Hidden-Pedestrians-Cyclists1" target="_blank" rel="noopener">https://github.com/Dias266/Roadside-Assistant-for-Hidden-Pedestrians-Cyclists1</a></td>
+        </tr>
+        <tr>
+          <td>Software engineering practices, testing, and deployment</td>
+          <td>Needed for reproducible digital twin experiments. Implemented Dockerized services, automated CI/CD pipelines, and regression tests for multi-agent software.</td>
+          <td><a href="https://github.com/Dias266/Multi-Agent-System-for-Autonomous-Vehicle-Predictive-Maintenance" target="_blank" rel="noopener">https://github.com/Dias266/Multi-Agent-System-for-Autonomous-Vehicle-Predictive-Maintenance</a></td>
+        </tr>
+        <tr>
+          <td>Reinforcement learning, graph neural networks, and building science</td>
+          <td>Core HBC research methods for adaptive control and structural sensing. Foundational ML coursework completed; no prior building-science or GNN research yet.</td>
+          <td>MSc coursework (Data Mining, Machine Learning, Intelligent Systems)</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 5. SELECTED WORK AND CODE -->
+  <section id="selected-work">
+    <h2>5. Selected Work and Code</h2>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 28%;">Project or publication</th>
+          <th style="width: 44%;">Individual contribution</th>
+          <th style="width: 28%;">Link to work or code</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Intelligent Systems Engineering — Multi-Agent Predictive Maintenance</td>
+          <td>Designed BDI agents in Jason/AgentSpeak and Java 21 with MQTT event coordination for decentralized fleet maintenance decisions in a team of three.</td>
+          <td><a href="https://github.com/Dias266/ISE2/tree/main/Multi-Agent-System-for-Autonomous-Vehicle-Predictive-Maintenance-main" target="_blank" rel="noopener">https://github.com/Dias266/ISE2/tree/main/Multi-Agent-System-for-Autonomous-Vehicle-Predictive-Maintenance-main</a></td>
+        </tr>
+        <tr>
+          <td>Multi-Agent System DevOps, Testing &amp; Full-Stack Platform</td>
+          <td>Built Docker containerization, CircleCI automated test pipelines, Python/Weka ML integration, and telemetry interfaces for the multi-agent maintenance platform.</td>
+          <td><a href="https://github.com/Dias266/Multi-Agent-System-for-Autonomous-Vehicle-Predictive-Maintenance" target="_blank" rel="noopener">https://github.com/Dias266/Multi-Agent-System-for-Autonomous-Vehicle-Predictive-Maintenance</a></td>
+        </tr>
+        <tr>
+          <td>Vehicle Predictive Maintenance Analytics (Explainable ML Study)</td>
+          <td>Implemented sensor preprocessing, Isolation Forest anomaly detection, classifier benchmarking, and SHAP feature-attribution analysis to explain failure predictions.</td>
+          <td><a href="https://github.com/Dias266/Vehicle-Predictive-Maintenance-Analytics" target="_blank" rel="noopener">https://github.com/Dias266/Vehicle-Predictive-Maintenance-Analytics</a></td>
+        </tr>
+        <tr>
+          <td>Roadside Assistant for Hidden Pedestrians &amp; Cyclists (CARLA)</td>
+          <td>Built simulated roadside perception pipelines and V2X/MQTT warning agents in Python to detect occluded road users and alert approaching vehicles.</td>
+          <td><a href="https://github.com/Dias266/Roadside-Assistant-for-Hidden-Pedestrians-Cyclists1" target="_blank" rel="noopener">https://github.com/Dias266/Roadside-Assistant-for-Hidden-Pedestrians-Cyclists1</a></td>
+        </tr>
+        <tr>
+          <td>Multi-Agent AI Auditing &amp; Synthesis Platform (Huddlefix OÜ)</td>
+          <td>Solely designed Python multi-agent orchestration (Google ADK, FastMCP, LangGraph), strict Pydantic schema guardrails, and LangFuse evaluation pipelines. Code is proprietary.</td>
+          <td>Alternative RAG &amp; Go Cryptography verification: <a href="https://www.boot.dev/certificates/8ddb5c1c-f5e0-4379-93a9-7a74ea28c8bf" target="_blank" rel="noopener">https://www.boot.dev/certificates/8ddb5c1c-f5e0-4379-93a9-7a74ea28c8bf</a></td>
+        </tr>
+        <tr>
+          <td>Shipping on the Air — Event-Driven Distributed Microservices</td>
+          <td>Designed domain-driven, event-sourced microservices with Kafka, Kubernetes, Prometheus/Grafana observability, and automated test suites for autonomous delivery coordination.</td>
+          <td><a href="https://github.com/danialkh/shipping-on-the-air-assignment1" target="_blank" rel="noopener">https://github.com/danialkh/shipping-on-the-air-assignment1</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <footer>
+    Prepared for TU Delft — Department of Materials, Mechanics, Management &amp; Design (3MD) | Application Deadline: January 14, 2027.
+  </footer>
+
+</body>
+</html>
